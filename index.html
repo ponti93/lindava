@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Linda | Virtual Assistant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                dark: '#2C1A12', // Deep chocolate/coffee
+                brown: '#5D4037', // Medium elegant brown
+                gold: '#C5A065', // Muted gold/bronze
+                light: '#F5EFE6', // Cream/Off-white
+                accent: '#E6D2B5', // Champagne
+              }
+            },
+            fontFamily: {
+              serif: ['"Playfair Display"', 'serif'],
+              sans: ['"Lato"', 'sans-serif'],
+            },
+            backgroundImage: {
+              'luxury-gradient': 'linear-gradient(to bottom right, #2C1A12, #4A332A)',
+              'gold-gradient': 'linear-gradient(to right, #C5A065, #E6D2B5, #C5A065)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #F5EFE6;
+        color: #2C1A12;
+        overflow-x: hidden;
+      }
+      .text-outline-gold {
+        -webkit-text-stroke: 1px #C5A065;
+        color: transparent;
+      }
+      .glass-card {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(197, 160, 101, 0.3);
+      }
+      /* Smooth scrolling */
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
